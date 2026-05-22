@@ -1,0 +1,6 @@
+{
+  "name": "Matniyozov Mansurbek Portfolio",
+  "description": "Futuristic cyberpunk developer portfolio and AI assistant for frontend engineer Mansurbek Matniyozov.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
