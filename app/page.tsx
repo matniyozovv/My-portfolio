@@ -161,7 +161,7 @@ export default function Home() {
           {/* Social icons CTA right */}
           <div className="flex items-center gap-3">
             <a 
-              href="https://github.com/MansurbekMatniyozov" 
+              href="https://github.com/matniyozovv" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="text-slate-400 hover:text-white transition"
@@ -170,7 +170,7 @@ export default function Home() {
               <Github className="w-4 h-4" />
             </a>
             <a 
-              href="https://t.me/matniyozov_010" 
+              href="https://t.me/matniyozovv_m" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="text-slate-400 hover:text-cyber-blue transition"
@@ -245,15 +245,15 @@ export default function Home() {
             <div className="flex items-center gap-5 pt-4">
               <span className="text-[11px] font-mono text-slate-500 tracking-wider">SECURE DIGITAL PATHS //</span>
               <div className="flex items-center gap-3">
-                <a href="https://github.com/MansurbekMatniyozov" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-[#00f0ff] text-xs font-mono transition flex items-center gap-1">
+                <a href="https://github.com/matniyozovv" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-[#00f0ff] text-xs font-mono transition flex items-center gap-1">
                   <Github className="w-3.5 h-3.5" />
                   <span>GitHub</span>
                 </a>
-                <a href="https://t.me/matniyozov_010" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-[#00f0ff] text-xs font-mono transition flex items-center gap-1">
+                <a href="https://t.me/matniyozovv_m" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-[#00f0ff] text-xs font-mono transition flex items-center gap-1">
                   <Send className="w-3.5 h-3.5" />
                   <span>Telegram</span>
                 </a>
-                <a href="https://instagram.com/matniyozovv_o10" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-[#00f0ff] text-xs font-mono transition flex items-center gap-1">
+                <a href="https://instagram.com/matniyozvvv" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-[#00f0ff] text-xs font-mono transition flex items-center gap-1">
                   <Instagram className="w-3.5 h-3.5" />
                   <span>Instagram</span>
                 </a>
@@ -272,7 +272,7 @@ export default function Home() {
                 {/* Simulated bios block */}
                 <div className="pb-3 border-b border-cyber-border flex justify-between items-center">
                   <span className="text-slate-400">NODE_OPERATOR:</span>
-                  <span className="text-white hover:text-cyber-blue transition font-bold">MANSURBEK_</span>
+                  <span className="text-white hover:text-cyber-blue transition font-bold">matniyozovv</span>
                 </div>
                 
                 <div className="pb-3 border-b border-[#1e293b] flex justify-between items-center text-[11px]">
@@ -282,7 +282,7 @@ export default function Home() {
 
                 <div className="pb-3 border-b border-[#1e293b] flex justify-between items-center text-[11px]">
                   <span className="text-slate-400">CORE_EXPERIENCE:</span>
-                  <span className="text-[#00f0ff] font-bold">3.00 YEARS_STATIONED</span>
+                  <span className="text-[#00f0ff] font-bold">3-YEARS</span>
                 </div>
 
                 <div className="pb-3 border-b border-[#1e293b] flex justify-between items-center text-[11px]">
@@ -783,14 +783,14 @@ export default function Home() {
               </p>
 
               <div className="space-y-3 pt-2 text-xs font-mono">
-                <a href="mailto:matniyozovw,o10@gmail.com" className="flex items-center gap-2.5 text-slate-300 hover:text-cyber-blue transition">
+                <a href="mailto:matniyozovw.o10@gmail.com" className="flex items-center gap-2.5 text-slate-300 hover:text-cyber-blue transition">
                   <Mail className="w-4 h-4 text-cyber-pink" />
-                  <span>matniyozovw,o10@gmail.com</span>
+                  <span>matniyozovw.o10@gmail.com</span>
                 </a>
 
-                <a href="https://t.me/matniyozov_010" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-slate-300 hover:text-cyber-blue transition">
+                <a href="https://t.me/matniyozovv_m" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-slate-300 hover:text-cyber-blue transition">
                   <Send className="w-4 h-4 text-cyber-blue" />
-                  <span>@matniyozov_010</span>
+                  <span>@matniyozovv_m</span>
                 </a>
               </div>
             </div>
@@ -815,7 +815,7 @@ export default function Home() {
               ) : (
                 <form onSubmit={handleSubmitContact} className="space-y-4 font-mono text-xs">
                   <div className="space-y-1.5 flex flex-col">
-                    <label className="text-slate-400 text-[10px]">VISITOR_TAGNAME</label>
+                    <label className="text-slate-400 text-[10px]">NAME</label>
                     <input
                       type="text"
                       required
@@ -827,7 +827,7 @@ export default function Home() {
                   </div>
 
                   <div className="space-y-1.5 flex flex-col">
-                    <label className="text-slate-400 text-[10px]">VISITOR_ELECTRONIC_MAIL</label>
+                    <label className="text-slate-400 text-[10px]">EMAIL</label>
                     <input
                       type="email"
                       required
@@ -839,7 +839,7 @@ export default function Home() {
                   </div>
 
                   <div className="space-y-1.5 flex flex-col">
-                    <label className="text-slate-400 text-[10px]">BULLETIN_TRANSMISSION_BODY</label>
+                    <label className="text-slate-400 text-[10px]">MESSAGE</label>
                     <textarea
                       required
                       rows={3}
@@ -864,7 +864,7 @@ export default function Home() {
                     ) : (
                       <>
                         <Send className="w-3.5 h-3.5" />
-                        <span>ROUT_TRANSMISSION_SIGNAL</span>
+                        <span>SEND TRANSMISSION</span>
                       </>
                     )}
                   </button>
@@ -879,7 +879,6 @@ export default function Home() {
       <footer className="border-t border-cyber-border py-10 px-4 md:px-8 bg-slate-950/90 z-10 relative">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="flex items-center gap-2 font-mono text-xs">
-            <span className="text-[#00f0ff]">&lt;M-010 /&gt;</span>
             <span className="text-slate-500">Built with 100% reactive client engines | 2026</span>
           </div>
 

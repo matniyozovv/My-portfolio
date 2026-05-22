@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Matniyozov Mansurbek | Premium Frontend Architect Portfolio",
+  title: "Matniyozov Mansurbek | Portfolio",
   description: "Explore the cybernetic portfolio of Matniyozov Mansurbek, a Creative Frontend Engineer specialized in high-performance React, Next.js, and interactive HTML5 Canvas experiences.",
 };
 
